@@ -295,7 +295,7 @@ async function sendStk(e){
   try{await api("send",{text:v,to:p.to});p.ok=1;await poll();}
   catch(er){pend=pend.filter(function(x){return x!==p;});draw();$("sub").dataset.err=1;$("sub").textContent="Sticker not sent: "+er.message;}
 }
-var GIPHY_KEY="";   // paste your free API key from developers.giphy.com between the quotes
+var GIPHY_KEY="LugYcTEktsa0Axpgcd9oGiGbpsTO9cfk";   // paste your free API key from developers.giphy.com between the quotes
 var gT=0;
 function gifLoad(q){
   var g=$("gifg");g.textContent="";
